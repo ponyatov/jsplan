@@ -1,10 +1,8 @@
 let app = Sys.getcwd () |> String.split_on_char '/' |> List.rev |> List.hd
-let title = "OpenSource sPlan clone"
+let title = "2D scheming: sPlan clone (OpenSource)"
 let about = "\
-- Web/network mode
-- ASCII data parsing
-- programming language workbench
-- high-level code generation
+- Web/network/collab mode
+- forced ASCII data formats (exchange- and git-friendly)
 "
 
 (* *)
